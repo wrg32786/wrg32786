@@ -24,7 +24,7 @@ What's inside:
 - The AIgent daily, read by 12,000+
 - New builds and tools as we ship them
 
-First 100 members lock in $89/month. Then $129.
+First 100 members lock in $89/month. Then $129. Standard access for just $9.
 
 #### The tools, in the open
 
