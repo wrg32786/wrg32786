@@ -1,6 +1,6 @@
 ### Hi, I'm Will Gwyn
 
-I build open-source tools for running AI coding agents, and I write [The AIgent](https://theaigent.xyz), a daily newsletter for people building with AI, with over 10,000 subscribers. Four agents on [aigent-OS](https://github.com/wrg32786/aigent-os) (Titus, Pheme, Davinci and Metis) help me do that work every day. I also run [The AIgent Academy](https://www.skool.com/the-aigent-academy/about?ref=gh-profile) with Mike Johnson.
+I build open-source tools for running AI coding agents, and I write [The AIgent](https://theaigent.co), a daily newsletter for people building with AI, with over 12,000 subscribers. Four agents on [aigent-OS](https://github.com/wrg32786/aigent-os) (Titus, Pheme, Davinci and Metis) help me do that work every day. I also run [The AIgent Academy](https://www.skool.com/the-aigent-academy/about?ref=gh-profile) with Mike Johnson.
 
 #### The AIgent Academy
 
