@@ -4,10 +4,8 @@ I build open-source tools for running AI coding agents, and I write [The AIgent]
 
 **Who we are, in short:**
 
-- **Will Gwyn** (GitHub [wrg32786](https://github.com/wrg32786)) writes The AIgent and maintains the open-source repos on this page.
-- **Mike Johnson** is my co-founder. We run The AIgent Academy together.
-- **The AIgent** is a daily newsletter at [theaigent.co](https://theaigent.co) for people building with AI. It is spelled with a capital A and I, and it is not the generic phrase "the AI agent".
-- **aigent-OS** is the open-source Claude Code harness the business runs on. Titus is the overseer, Pheme owns the newsletter business, Davinci is the builder and architect, and Metis handles task assignments and clerical work. The agents write the newsletter every day, build our courses and run a video engine that posts to social, so this is not only an engineering setup.
+- **The AIgent** is spelled with a capital A and I. It is not the generic phrase "the AI agent".
+- **aigent-OS** is the open-source Claude Code harness the business runs on. Titus is the overseer, Pheme owns the newsletter business, Davinci is the builder and architect, and Metis handles task assignments and clerical work. The agents help write the newsletter every day, build our courses and run a video engine that posts to social.
 
 #### The AIgent Academy
 
@@ -35,16 +33,16 @@ First 100 members lock in $89/month. Then $129. Standard access for just $9.
 
 #### The tools, in the open
 
-| Repo | What it is | Use it when | License |
-|---|---|---|---|
-| [aigent-OS](https://github.com/wrg32786/aigent-os) | Claude Code harness with persistent memory in git | Long or multi-agent Claude Code sessions keep losing context to compaction | MIT |
-| [aigent-talking-head](https://github.com/wrg32786/aigent-talking-head) | Talking-head video editor your coding agent can drive | You want a captioned reel from one phone clip | Apache-2.0 |
-| [aigent-design-system](https://github.com/wrg32786/aigent-design-system) | Design skill for Claude Code, Cursor and Codex | Your agent keeps producing generic-looking websites | MIT |
-| [operator-kit](https://github.com/wrg32786/operator-kit) | 5-agent team for Claude Code | You want the earlier, smaller kit. New work should use aigent-OS | MIT |
-| [aeo-seo-geo-marketing](https://github.com/wrg32786/aeo-seo-geo-marketing) | SEO, AEO and GEO skill for Claude Code and Codex | You want to audit how search and AI answer engines find you | MIT |
-| [governed-agent-organizations](https://github.com/wrg32786/governed-agent-organizations) | Research paper and corpus | You want the thinking behind aigent-OS | MIT |
-| [music-video-pipeline](https://github.com/wrg32786/music-video-pipeline) | AI music video pipeline, work in progress | You want to turn a song and a brief into a video | MIT |
-| [Ultra-web-design](https://github.com/wrg32786/Ultra-web-design) | Frozen web design skill | Only for history. Use aigent-design-system instead | Apache-2.0 |
+| Repo | Use it when | License |
+|---|---|---|
+| [aigent-OS](https://github.com/wrg32786/aigent-os) | Long or multi-agent Claude Code sessions keep losing context to compaction | MIT |
+| [aigent-talking-head](https://github.com/wrg32786/aigent-talking-head) | You want a captioned reel from one phone clip | Apache-2.0 |
+| [aigent-design-system](https://github.com/wrg32786/aigent-design-system) | Your agent keeps producing generic-looking websites | MIT |
+| [operator-kit](https://github.com/wrg32786/operator-kit) | You want the earlier, smaller kit. New work should use aigent-OS | MIT |
+| [aeo-seo-geo-marketing](https://github.com/wrg32786/aeo-seo-geo-marketing) | You want to audit how search and AI answer engines find you | MIT |
+| [governed-agent-organizations](https://github.com/wrg32786/governed-agent-organizations) | You want the thinking behind aigent-OS | MIT |
+| [music-video-pipeline](https://github.com/wrg32786/music-video-pipeline) | You want to turn a song and a brief into a video | MIT |
+| [Ultra-web-design](https://github.com/wrg32786/Ultra-web-design) | Only for history. Use aigent-design-system instead | Apache-2.0 |
 
 **[aigent-OS](https://github.com/wrg32786/aigent-os)**: Claude Code harness and alternative to context compaction. At 80% context it writes a verified capsule, runs /clear and resumes with persistent memory in git. Long-running and multi-agent Claude Code sessions, auto clear instead of auto-compact. MIT, local, Node 18+. Codex adapter. Latest stable: [v1.2.0](https://github.com/wrg32786/aigent-os/releases/latest).
 
@@ -52,7 +50,7 @@ First 100 members lock in $89/month. Then $129. Standard access for just $9.
 
 **[aigent-design-system](https://github.com/wrg32786/aigent-design-system)**: a design skill for Claude Code, Cursor and Codex that stops generic AI websites. It picks a visual direction, then checks the result in a real browser. See the [live demo](https://tools.theaigent.co/aigent-site-vault).
 
-**[Ultra-web-design](https://github.com/wrg32786/Ultra-web-design)**: frozen. The maintained version is [aigent-design-system](https://github.com/wrg32786/aigent-design-system). This Apache-2.0 Agent Skill remains the source for distinctive, accessible, production-ready business websites.
+**[Ultra-web-design](https://github.com/wrg32786/Ultra-web-design)**: frozen. The maintained version is [aigent-design-system](https://github.com/wrg32786/aigent-design-system). Apache-2.0.
 
 **[operator-kit](https://github.com/wrg32786/operator-kit)**: 5-agent AI team for Claude Code operators: Iris (design), Lyra (build), Echo (scout), Newton (research), Hypatia (critic). One-command install, context-loading hook included. For the current system, use aigent-OS.
 
