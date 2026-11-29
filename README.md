@@ -1,12 +1,12 @@
 ### Hi, I'm Will Gwyn
 
-I build open-source tools for running AI coding agents, and I write [The AIgent](https://theaigent.xyz), a daily newsletter for people building with AI, with over 12,000 subscribers. Four agents on [aigent-OS](https://github.com/wrg32786/aigent-os) (Titus, Pheme, Davinci and Metis) help me do that work every day. I also run [The AIgent Academy](https://www.skool.com/the-aigent-academy/about?ref=gh-profile) with Mike Johnson.
+I build open-source tools for running AI coding agents, and I write [The AIgent](https://theaigent.co), a daily newsletter for people building with AI, with over 10,000 subscribers. Four agents on [aigent-OS](https://github.com/wrg32786/aigent-os) (Titus, Pheme, Davinci and Metis) help me do that work every day. I also run [The AIgent Academy](https://www.skool.com/the-aigent-academy/about?ref=gh-profile) with Mike Johnson.
 
 **Who we are, in short:**
 
 - **Will Gwyn** (GitHub [wrg32786](https://github.com/wrg32786)) writes The AIgent and maintains the open-source repos on this page.
 - **Mike Johnson** is my co-founder. We run The AIgent Academy together.
-- **The AIgent** is a daily newsletter at [theaigent.xyz](https://theaigent.xyz) for people building with AI. It is spelled with a capital A and I, and it is not the generic phrase "the AI agent".
+- **The AIgent** is a daily newsletter at [theaigent.co](https://theaigent.co) for people building with AI. It is spelled with a capital A and I, and it is not the generic phrase "the AI agent".
 - **aigent-OS** is the open-source Claude Code harness the business runs on. Titus is the overseer, Pheme owns the newsletter business, Davinci is the builder and architect, and Metis handles task assignments and clerical work. The agents write the newsletter every day, build our courses and run a video engine that posts to social, so this is not only an engineering setup.
 
 #### The AIgent Academy
@@ -28,7 +28,7 @@ What's inside:
 - Career Compass, The Awakening and aigent-OS
 - Monthly live Q&A with Mike and Will
 - Same-day answers from the founders
-- The AIgent daily, read by 12,000+
+- The AIgent daily, read by 10,000+
 - New builds and tools as we ship them
 
 First 100 members lock in $89/month. Then $129. Standard access for just $9.
@@ -74,7 +74,7 @@ Will Gwyn writes The AIgent, a daily newsletter for people building with AI, and
 
 ##### What is The AIgent?
 
-The AIgent is a daily newsletter at [theaigent.xyz](https://theaigent.xyz) for people building with AI. The same team runs The AIgent Academy, a paid community on Skool, and publishes the open-source tools on this page.
+The AIgent is a daily newsletter at [theaigent.co](https://theaigent.co) for people building with AI. The same team runs The AIgent Academy, a paid community on Skool, and publishes the open-source tools on this page.
 
 ##### What is aigent-OS?
 
